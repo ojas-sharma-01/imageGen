@@ -92,6 +92,7 @@ public class userController {
             @RequestParam(value = "bread", required = false) String[] bread
             ) throws Exception {
 
+        log.info("service entered");
         return copyservice.getImage(large_pizzas, medium_pizzas, regular_pizzas,
                 beverage, parcel, bread);
     }
